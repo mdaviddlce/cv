@@ -1,0 +1,155 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Marcos de la Cruz | Portafolio</title>
+
+  <!-- Fuente moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Fondo (imagen + glow) -->
+  <div class="bg" aria-hidden="true"></div>
+
+  <div class="shell">
+    <!-- Marco tipo “glass board” -->
+    <div class="frame">
+
+      <!-- Header -->
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo-dot"></span>
+          <span class="brand-name">CV</span>
+        </div>
+
+        <nav class="pill-nav" aria-label="Navegación principal">
+          <a class="pill-link is-active" href="#features" data-i18n="nav.features">Features</a>
+          <a class="pill-link" href="#projects" data-i18n="nav.projects">Projects</a>
+          <a class="pill-link" href="#about" data-i18n="nav.about">About</a>
+          <a class="pill-link" href="#reviews" data-i18n="nav.reviews">Reviews</a>
+        </nav>
+
+        <div class="topbar-actions">
+          <button class="lang-btn" id="langToggle" type="button" aria-label="Cambiar idioma">
+            <!-- Ícono globo (SVG inline) -->
+            <svg viewBox="0 0 24 24" class="lang-ico" aria-hidden="true">
+              <path fill="currentColor" d="M12 2a10 10 0 1 0 .001 20.001A10 10 0 0 0 12 2Zm7.94 9h-3.18a15.6 15.6 0 0 0-1.38-5.02A8.03 8.03 0 0 1 19.94 11ZM12 4c.93 0 2.24 1.76 3.06 7H8.94C9.76 5.76 11.07 4 12 4ZM4.06 13h3.18c.22 1.82.7 3.56 1.38 5.02A8.03 8.03 0 0 1 4.06 13Zm3.18-2H4.06a8.03 8.03 0 0 1 4.56-5.02A15.6 15.6 0 0 0 7.24 11ZM12 20c-.93 0-2.24-1.76-3.06-7h6.12C14.24 18.24 12.93 20 12 20Zm3.38-1.98c.68-1.46 1.16-3.2 1.38-5.02h3.18a8.03 8.03 0 0 1-4.56 5.02Z"/>
+            </svg>
+            <span class="lang-label" id="langLabel">ES</span>
+          </button>
+
+          <a class="pill-cta" href="#contact" data-i18n="nav.contact">Contact</a>
+        </div>
+      </header>
+
+      <div class="divider"></div>
+
+      <!-- Hero -->
+      <main class="hero">
+        <div class="hero-left">
+          <h1 class="headline">
+            ING.<br/>
+            <span class="headline-accent">MARCOS</span><br/>
+            DE LA CRUZ
+          </h1>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact" data-i18n="hero.talk">Hablemos</a>
+            <a class="btn btn-ghost" href="#projects" data-i18n="hero.aboutMe">Acerca de mí</a>
+          </div>
+
+          <p class="hero-footnote">
+            <span class="bullet"></span>
+            <span data-i18n="hero.footnote">
+              Enfocado en soluciones con datos (SQL, Python, Power BI) y desarrollo de software.
+            </span>
+          </p>
+        </div>
+
+        <aside class="hero-right">
+          <div class="glass-panel">
+            <div class="panel-bar"></div>
+
+            <p data-i18n="hero.panel">
+              Ingeniero en Sistemas enfocado en Análisis e Ingeniería de Datos,
+              con experiencia en Python, SQL y BI. Me especializo en
+              transformar datos en información clara y útil para la toma de decisiones.
+            </p>
+
+            <div class="panel-stats">
+              <div class="stat">
+                <div class="stat-k">Python</div>
+                <div class="stat-v" data-i18n="stats.python">Data + Apps</div>
+              </div>
+              <div class="stat">
+                <div class="stat-k">SQL</div>
+                <div class="stat-v" data-i18n="stats.sql">Modelado + ETL</div>
+              </div>
+              <div class="stat">
+                <div class="stat-k">BI</div>
+                <div class="stat-v" data-i18n="stats.bi">Insights</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </main>
+
+      <!-- Cards inferiores -->
+      <section id="features" class="cards">
+        <article class="card glass-card">
+          <h3 data-i18n="cards.growth.title">Accelerate Growth</h3>
+          <p data-i18n="cards.growth.desc">Automatizo procesos y estructuro datos para acelerar decisiones con confianza.</p>
+          <div class="card-icon" aria-hidden="true"></div>
+        </article>
+
+        <article class="card glass-card">
+          <h3 data-i18n="cards.privacy.title">Privacy First</h3>
+          <p data-i18n="cards.privacy.desc">Diseño con buenas prácticas: control de accesos, backups y manejo responsable.</p>
+          <div class="card-icon" aria-hidden="true"></div>
+        </article>
+      </section>
+
+      <!-- Secciones -->
+      <section id="projects" class="section">
+        <h2 data-i18n="sections.projects">Projects</h2>
+        <p data-i18n="sections.projectsDesc">Luego aquí ponemos tus proyectos (GitHub, dashboards, apps, etc.).</p>
+      </section>
+
+      <section id="about" class="section">
+        <h2 data-i18n="sections.about">About</h2>
+        <p data-i18n="sections.aboutDesc">Breve historia profesional + stack + enfoque a datos.</p>
+      </section>
+
+      <section id="reviews" class="section">
+        <h2 data-i18n="sections.reviews">Reviews</h2>
+        <p data-i18n="sections.reviewsDesc">Testimonios / resultados (pueden ser 2-3 cards).</p>
+      </section>
+
+      <section id="contact" class="section">
+        <h2 data-i18n="sections.contact">Contact</h2>
+        <p>
+          <span data-i18n="contact.email">Email</span>:
+          <a href="mailto:mdaviddlce@gmail.com">mdaviddlce@gmail.com</a> ·
+          LinkedIn:
+          <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/mdaviddlce">mdaviddlce</a>
+        </p>
+      </section>
+
+      <footer class="footer">
+        <span>© <span id="y"></span> Marcos de la Cruz</span>
+        <span class="footer-right">Minimal · Glass · Elegant</span>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
